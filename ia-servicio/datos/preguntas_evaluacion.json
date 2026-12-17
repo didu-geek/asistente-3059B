@@ -1,0 +1,20 @@
+[
+  {"pregunta": "¿Dónde se calcula el descuento por monto de compra?", "esperadas": ["CalculadoraDescuentos.cs"]},
+  {"pregunta": "¿Qué porcentaje de descuento se aplica y a partir de qué monto?", "esperadas": ["CalculadoraDescuentos.cs", "manual_tecnico.md"]},
+  {"pregunta": "¿Cómo se registra una venta?", "esperadas": ["ServicioVentas.cs"]},
+  {"pregunta": "¿Dónde se agrega el impuesto al total?", "esperadas": ["ServicioVentas.cs"]},
+  {"pregunta": "¿Cómo se valida que haya inventario suficiente de un producto?", "esperadas": ["Producto.cs", "ServicioVentas.cs"]},
+  {"pregunta": "¿Qué ocurre cuando se cancela una venta?", "esperadas": ["ServicioVentas.cs", "reglas_negocio.md"]},
+  {"pregunta": "¿Dónde se guardan las ventas?", "esperadas": ["RepositorioVentas.cs"]},
+  {"pregunta": "¿Cómo se obtiene el subtotal de una venta?", "esperadas": ["Venta.cs"]},
+  {"pregunta": "¿Cómo se da de alta un cliente nuevo?", "esperadas": ["ClienteController.php"]},
+  {"pregunta": "¿Se valida el correo electrónico del cliente?", "esperadas": ["ClienteController.php", "manual_tecnico.md"]},
+  {"pregunta": "¿Cómo se conecta el sistema a la base de datos?", "esperadas": ["conexion.php"]},
+  {"pregunta": "¿Qué reporte muestra las ventas de cada día?", "esperadas": ["ReporteVentas.php"]},
+  {"pregunta": "¿Cuáles son los artículos con más unidades vendidas?", "esperadas": ["ReporteVentas.php"]},
+  {"pregunta": "¿Se puede exportar un reporte a Excel o CSV?", "esperadas": ["ReporteVentas.php"]},
+  {"pregunta": "¿Cómo se buscan clientes por nombre?", "esperadas": ["ClienteController.php"]},
+  {"pregunta": "¿Cuál es la arquitectura general del sistema?", "esperadas": ["manual_tecnico.md"]},
+  {"pregunta": "¿Qué pasa si un producto no tiene stock al vender?", "esperadas": ["ServicioVentas.cs", "Producto.cs"]},
+  {"pregunta": "¿Cómo se genera la factura electrónica?", "esperadas": ["manual_tecnico.md"]}
+]

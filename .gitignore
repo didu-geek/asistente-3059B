@@ -1,0 +1,36 @@
+# Configuración local y credenciales (solo se suben los .env.example)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+auth.json
+
+# Historial local del editor (puede contener copias de .env)
+.history/
+.vscode/
+.idea/
+
+# Dependencias y entornos
+ia-servicio/venv/
+venv/
+.venv/
+backend/vendor/
+frontend/node_modules/
+node_modules/
+
+# Datos generados por el servicio de IA
+ia-servicio/repos/
+ia-servicio/modelos/
+ia-servicio/uvicorn
+__pycache__/
+*.pyc
+
+# Compilados, registros y temporales
+frontend/dist/
+frontend/dev-dist/
+*.log
+.DS_Store
+Thumbs.db
